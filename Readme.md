@@ -1,6 +1,6 @@
 # AuthSphere — Full Stack Authentication & User Management Platform
 
-Max-Q is a modern full-stack authentication and user management platform built with the MERN stack. The application provides secure user authentication, profile management, password updates, and account customization features.
+AuthSphere is a modern full-stack authentication and user management platform built with the MERN stack. The application provides secure user authentication, profile management, password updates, and account customization features.
 
 # Features
 - Authentication
